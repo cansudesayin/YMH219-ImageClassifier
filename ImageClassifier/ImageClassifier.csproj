@@ -11,7 +11,7 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.ML" Version="6.0.0" />
     <PackageReference Include="Microsoft.ML.Vision" Version="6.0.0" />
-    <PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.3.1" />
+    <PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.10.0" />
   </ItemGroup>
 
 </Project>
