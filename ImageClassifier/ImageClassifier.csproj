@@ -13,5 +13,12 @@
     <PackageReference Include="Microsoft.ML.Vision" Version="6.0.0" />
     <PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.10.0" />
   </ItemGroup>
-
+	<ItemGroup>
+		<None Update="Model\model.zip">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="Model\model.etiketler.txt">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
 </Project>
